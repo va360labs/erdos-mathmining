@@ -5,7 +5,7 @@
 Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base de problemas de Tao](https://github.com/teorth/erdosproblems/blob/b3337ebac10945fd38acbd00db8a40ec67a26244/data/problems.yaml) con las referencias y entregas recientes de cada problema. Las notas recogen el alcance exacto de cada propuesta, los antecedentes que encontramos y las cuestiones que continúan abiertas.
 
 - [32 · Complementos aditivos de los primos](32/RESEARCH.md). Enviado como parcial con referencia N8NG2B sobre huecos, constantes y selección independiente. La pregunta general sigue abierta.
-- [40 · Escalas prescritas](40/RESEARCH.md). Resultado parcial sobre pérdidas oscilantes, bloques y el umbral para conservar un conjunto infinito. La clasificación general sigue abierta.
+- [40 · Escalas prescritas](40/RESEARCH.md). Enviado como parcial con referencia RF3SXZ sobre pérdidas oscilantes, bloques y el umbral para conservar un conjunto infinito. La clasificación general sigue abierta.
 - [41 · Ventanas móviles](41/RESEARCH.md). Enviado como parcial con referencia DN6K48. La cobertura cuantitativa no descarta la concentración dentro de sus componentes.
 - [50 · Cocientes de Euler](50/RESEARCH.md). Enviado como parcial con referencia F9EEZQ sobre los puntos de tangencia y la masa de intervalos. Queda abierta la existencia de una derivada positiva finita.
 - [86 · Hipercubos sin cuadrados](86/RESEARCH.md). Enviado como parcial con referencia TT4KJK. Cubre indicadores de grado hasta cuatro. Queda abierta la cuestión de los grados mayores.
