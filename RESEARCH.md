@@ -8,6 +8,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 - [86 · Hipercubos sin cuadrados](86/RESEARCH.md). Enviado como parcial con referencia TT4KJK. Cubre indicadores de grado hasta cuatro. Queda abierta la cuestión de los grados mayores.
 - [120 · Dilataciones y cifras factoriales](120/RESEARCH.md). Enviado como parcial con referencia HY4X2D. La medida nula de las dilataciones excepcionales no garantiza que el conjunto sea vacío.
 - [161 · Equilibrio simultáneo](161/RESEARCH.md). Enviado como parcial con referencia SXY7ZF para uniformidades próximas a $n$. El salto en cero para ternas sigue abierto.
+- [470(i) · Números extraños impares](470/RESEARCH.md). Resultado parcial sobre el exceso relativo y los divisores de un prefijo. La existencia de un ejemplo impar queda abierta.
 - [552(i) · Dos rectas polares](552/RESEARCH.md). Enviado como parcial con referencia VFKQEK. La siguiente cuestión es ampliar las características admisibles.
 - [614 · Grafos próximos al mínimo](614/RESEARCH.md). Enviado como parcial con referencia JXGUPK. El paso siguiente es estudiar las contracciones de rango tres.
 - [661 · Distancias a una cuadrícula densa](661/RESEARCH.md). Enviado como parcial con referencia 37XVQM. Se aborda la pregunta de Le para densidad fija. Queda abierta la extensión a conjuntos arbitrarios en este enfoque.
