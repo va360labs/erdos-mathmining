@@ -11,6 +11,7 @@
 | [661](661/PRUEBA.md) | Distancias desde centros arbitrarios a una cuadrícula densa | Orden óptimo de la pérdida por centros excepcionales para densidad fija |
 | [711(i)](711/PRUEBA.md) | Frecuencia de los fallos al buscar múltiplos distintos | Cotas para bloques trasladados y relación con el soporte de una obstrucción |
 | [982](982/PRUEBA.md) | Distancias distintas desde un vértice | Restricciones de rigidez y generación del cuerpo de coordenadas |
+| [1088](1088/PRUEBA.md) | Subconjuntos con todas las distancias distintas en dimensión alta | Grado superior 27 para cinco puntos y [58 para seis](1088/SEIS.md), con [lema general](1088/GENERAL.md) |
 | [1183(i)](1183/PRUEBA.md) | Familias de conjuntos de un color cerradas por unión e intersección | Cota inferior de $13n/20-O(1)$ |
 
 Cada carpeta contiene la demostración, el código de comprobación y un registro de investigación con antecedentes, límites y pasos pendientes. El [registro general](RESEARCH.md) enlaza los detalles. La publicación de estas notas no acredita una evaluación favorable.
