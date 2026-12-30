@@ -5,6 +5,7 @@
 | Problema | Aportación propuesta | Alcance |
 |---|---|---|
 | [41](41/VENTANAS.md) | Concentración simultánea en intervalos arbitrariamente alejados | Órdenes impares, cubierta global y condición de convergencia para el orden tres |
+| [50](50/RESEARCH.md) | Derivadas de la distribución de los cocientes de Euler | [Calibre de exponente 8/5](50/SALIDAS.md), [ley de prefijos](50/COCIENTES.md) y [cota inferior con exponente 11/3](50/construccion.md) |
 | [86](86/PRUEBA.md) | Hipercubos sin cuadrados y reglas polinómicas sobre dos elementos | Densidad límite de 1/2 para grado hasta cuatro, con [apéndice](86/APENDICE.md) |
 | [120](120/ESCALAS.md) | Dilataciones excepcionales para sucesiones que tienden a cero | Calibres de Hausdorff para el factorial y [obstrucción con cifras](120/PREFIJOS.md) |
 | [161](161/PRUEBA.md) | Equilibrio simultáneo en todos los tamaños de subconjuntos | Fórmula exacta para $1\le n-t\le\sqrt{\log n}/10$ si $n$ es suficientemente grande, con [apéndice](161/ALTERNATIVA.md) |
