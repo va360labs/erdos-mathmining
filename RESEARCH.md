@@ -12,6 +12,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 - [50 · Cocientes de Euler](50/RESEARCH.md). Enviado como parcial con referencia F9EEZQ sobre los puntos de tangencia y la masa de intervalos. Queda abierta la existencia de una derivada positiva finita.
 - [86 · Hipercubos sin cuadrados](86/RESEARCH.md). Enviado como parcial con referencia TT4KJK. Cubre indicadores de grado hasta cuatro. Queda abierta la cuestión de los grados mayores.
 - [120 · Dilataciones y cifras factoriales](120/RESEARCH.md). Enviado como parcial con referencia HY4X2D. La medida nula de las dilataciones excepcionales no garantiza que el conjunto sea vacío.
+- [142 · Progresiones aritméticas](142/RESEARCH.md). Resultado parcial sobre la cota 123/104 del crecimiento de r₃ al duplicar el intervalo. La fórmula asintótica sigue abierta.
 - [159 · Cuadriláteros y conjuntos independientes](159/RESEARCH.md). Enviado como parcial con referencia S44K77 sobre pentágonos por arista, configuraciones inducidas y construcciones. Sigue abierto el exponente general.
 - [161 · Equilibrio simultáneo](161/RESEARCH.md). Enviado como parcial con referencia SXY7ZF para uniformidades próximas a $n$. El salto en cero para ternas sigue abierto.
 - [165 · Ramsey regular](165/RESEARCH.md). Enviado como parcial con referencia EJC767 sobre grados prescritos, error cuantitativo y resistencia a borrados. La constante general sigue abierta.
