@@ -4,6 +4,7 @@
 
 Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base de problemas de Tao](https://github.com/teorth/erdosproblems/blob/b3337ebac10945fd38acbd00db8a40ec67a26244/data/problems.yaml) con las referencias y entregas recientes de cada problema. Las notas recogen el alcance exacto de cada propuesta, los antecedentes que encontramos y las cuestiones que continúan abiertas.
 
+- [41 · Ventanas móviles](41/RESEARCH.md). Resultado parcial listo para revisión externa. La cobertura cuantitativa no descarta la concentración dentro de sus componentes.
 - [86 · Hipercubos sin cuadrados](86/RESEARCH.md). Enviado como parcial con referencia TT4KJK. Cubre indicadores de grado hasta cuatro. Queda abierta la cuestión de los grados mayores.
 - [161 · Equilibrio simultáneo](161/RESEARCH.md). Enviado como parcial con referencia SXY7ZF para uniformidades próximas a $n$. El salto en cero para ternas sigue abierto.
 - [552(i) · Dos rectas polares](552/RESEARCH.md). Enviado como parcial con referencia VFKQEK. La siguiente cuestión es ampliar las características admisibles.
