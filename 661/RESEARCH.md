@@ -1,0 +1,37 @@
+# Registro de investigación del problema 661
+
+30 de diciembre de 2026 · Resultado parcial para evaluación externa. [Demostración](PRUEBA.md).
+
+## Elección y alcance
+
+- [Erdős Problem a Day](https://erdosproblemaday.com/problem/661), [base de problemas de Tao](https://github.com/teorth/erdosproblems/blob/b3337ebac10945fd38acbd00db8a40ec67a26244/data/problems.yaml#L12874) y [enunciado formal](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/661.lean). La cuestión general pregunta si se pueden encontrar, para cada $n$ grande, dos conjuntos disjuntos de $n$ puntos del plano con $o(n/\sqrt{\log n})$ distancias cruzadas. El catálogo registra un premio de 50 dólares para el problema general. Esta nota no reivindica ese premio.
+- [Informe de la plataforma](https://erdosproblemaday.com/report/661) y [ficha de literatura](https://erdosproblems.ai/wiki/problems/distance_problems/E0661). El ejemplo de las cuadrículas es central para el orden de magnitud. Las tablas de [Balsa](https://erdosproblemaday.com/submission/04uaw6) y las determinaciones finitas de [Seijo](https://erdosproblemaday.com/submission/r1dk7p) y [Txena](https://erdosproblemaday.com/submission/fwdwn5) no responden a la cuestión uniforme de las excepciones.
+- [Hasegawa](https://github.com/KuhakuLabs/erdos-661/tree/4e6e6ecdc945a752f88923ff28960a6fc72b146c) propone una respuesta negativa al problema completo. La [evaluación de la plataforma](https://erdosproblemaday.com/submission/xavs6m) no verificó la parte central. El repositorio declara condicional el cierre en Lean. No hemos verificado ni refutado su manuscrito. Una cota global para conjuntos equilibrados no determina por sí sola el orden de la constante al hacer tender a cero la proporción de centros excepcionales.
+- El antecedente directo es [Leon Thanh Le, versión publicada el 30 de noviembre](https://doi.org/10.5281/zenodo.24666289). Las [fuentes de la versión consultada](https://github.com/ovolee37/erdos-661-preprints/blob/a1fc785ffaa5fe243dbee8c5e6d4d0407d0e1900/paper3/source/main.tex) contienen el enunciado cuantitativo en la línea 167, la criba en la sección 4, la construcción periódica en la sección 6 y el [problema sobre los exponentes](https://github.com/ovolee37/erdos-661-preprints/blob/a1fc785ffaa5fe243dbee8c5e6d4d0407d0e1900/paper3/source/main.tex#L1516). Nos limitamos a la parte de ese problema sobre la dependencia en $\epsilon$ para $0<\delta<1$ fijo en la cuadrícula de enteros. La escala de (1) es una comparación por dos constantes, no un equivalente con constante principal conocida.
+- También se consultaron [Le sobre transferencia bipartita](https://aixiv.online/abs/2611.03574), la [entrega de JOrmazabal sobre centros de altura grande](https://erdosproblemaday.com/submission/bc6jt4), [Amit sobre conjuntos con pocas distancias](https://hexagonmath.org/2612.04304v3) y materiales sobre [normas](https://hexagonmath.org/2612.05376v1) y [caracteres aditivos](https://hexagonmath.org/2612.05389v1). Se buscaron resultados en la web y en DataCite por número del problema, título del tercer artículo de Le y términos relativos a distancias ancladas y conjuntos excepcionales. No se identificó la estimación bilateral (1) en esta búsqueda. La prioridad no queda certificada.
+
+## Intentos y cambios de estrategia
+
+1. Intentamos obtener una ganancia mediante una criba de divisibilidad por primos descompuestos en los cuadrados de distancias. Una expansión de Fourier truncada separa conjuntos de centros y blancos si el corte inferior $W$ crece como potencia de la inversa de la densidad de centros. Esto pierde demasiado para identificar la dependencia en $\epsilon$. Además, la cota cualitativa para densidad fija ya estaba en el trabajo de Le.
+2. Adoptamos la criba de una dirección de Le. El segundo momento permite elegir $W$ del orden del cuadrado del logaritmo de la inversa de la densidad en el régimen de altura baja. Los primos omitidos dan un coste variable en las representaciones. Usar solo su primer momento no localiza el cuantil que corresponde a una densidad fija de blancos.
+3. El cambio de probabilidad por el factor $2^Z$ en la construcción superior conserva el factor de concentración $1/\sqrt T$. Para recuperar ese mismo factor en la cota inferior, la masa disponible en algunas clases puede ser de solo ese orden. Un error constante sobre todas las clases podría absorberla. Elevar la precisión de una única criba encarece el recuento por radio. La sección 7 resuelve esa dificultad mediante franjas de coste, varianza condicionada a los residuos pequeños y precisión creciente donde hay más margen de multiplicidad.
+4. Para alturas grandes usamos la separación del apartado 4. La coprimalidad de las dos coordenadas conjuntamente con el denominador reducido permite recuperar de manera única una parte de norma pequeña, incluso cuando el factor restante no sea invertible como entero gaussiano módulo ese denominador.
+
+## Controles reproducibles
+
+Desde esta carpeta basta Python 3.10 o posterior, sin dependencias.
+
+~~~sh
+python -B -X utf8 verificar.py
+python -B -X utf8 franjas.py
+~~~
+
+El [primer programa](verificar.py) usa aritmética exacta. Comprueba 5538 casos de centro y tamaño de cuadrícula y 479152 pares de centro y radio. Recuenta las clases para las nueve combinaciones de $p=5,13,17$ y $a=1,2,3$ de la fórmula (2). Comprueba la inclinación de las leyes de Bernoulli en seis productos, 63504 casos de las desigualdades truncadas de Bonferroni y las cotas por radio tras la criba. Con los cortes de prueba $W=5,Y=17$ se conservaron 456234 de 525110 normas positivas. Los 47593 pares de caso y radio cumplieron la cota. Los controles negativos incluyen multiplicar directamente aproximaciones inferiores que pueden ser negativas y cambiar la raíz elegida de un punto a otro.
+
+El [segundo programa](franjas.py) fija ocho centros por ejemplo. Usa los dos primos pequeños 5 y 13 truncados a una sola potencia y los dos de criba 17 y 29. Para cada clase pequeña contrasta el primer y el segundo momento exactos enumerando los valores de las dos formas lineales. Comprueba además la desigualdad para la parte positiva antes de restringir a los blancos. Para denominadores 1, 5, 13 y 65 se obtuvieron 10012, 7575, 8450 y 4225 combinaciones no vacías de clase y franja. Con 65 ambos primos pequeños dividen el denominador y todos los centros comparten franja dentro de cada clase. En el ejemplo la pérdida positiva es entonces cero, lo que corrigió una expectativa equivocada del primer control.
+
+Estos son ensayos finitos de los ingredientes. El resultado asintótico se basa en la prueba escrita. Dos agentes de IA distintos hicieron lecturas adversariales independientes sin recibir un veredicto previo. Se precisaron el dominio de $T$, la coprimalidad en la sección 4, la implicación para el supremo en la sección 3 y la independencia del módulo pequeño respecto de $M$. No quedaron objeciones matemáticas abiertas en esas lecturas. No hay revisión humana ni formalización en Lean.
+
+## Siguiente paso
+
+La obstrucción para 661 es que un conjunto arbitrario del plano no tiene por qué estar contenido en una cuadrícula de área comparable a su cardinalidad. Antes de intentar una reducción de ese tipo, estudiar qué hipótesis de pocas distancias cruzadas permiten extraer partes densas sobre una misma retícula. Dentro del problema de Le, estudiar una versión con $\delta$ variable. Las constantes y los umbrales de aproximación normal empleados aquí no dan esa uniformidad.
