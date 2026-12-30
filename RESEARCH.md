@@ -6,7 +6,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 
 - [30 · Conjuntos de Sidon](30/RESEARCH.md). Enviado como parcial con referencia 3C7PUW sobre el coeficiente del resto y la hipótesis acumulada de distancias. El exponente general sigue abierto.
 - [32 · Complementos aditivos de los primos](32/RESEARCH.md). Enviado como parcial con referencia N8NG2B sobre huecos, constantes y selección independiente. La pregunta general sigue abierta.
-- [39 · Una sucesión de Sidon en todas las escalas](39/RESEARCH.md). Resultado parcial sobre recuentos con error relativo y una barrera para productos bilineales por bloques. Queda abierta la existencia general.
+- [39 · Una sucesión de Sidon en todas las escalas](39/RESEARCH.md). Enviado como parcial con referencia HHFHV7 sobre recuentos con error relativo y una barrera para productos bilineales por bloques. Queda abierta la existencia general.
 - [40 · Escalas prescritas](40/RESEARCH.md). Enviado como parcial con referencia RF3SXZ sobre pérdidas oscilantes, bloques y el umbral para conservar un conjunto infinito. La clasificación general sigue abierta.
 - [41 · Ventanas móviles](41/RESEARCH.md). Enviado como parcial con referencia DN6K48. La cobertura cuantitativa no descarta la concentración dentro de sus componentes.
 - [50 · Cocientes de Euler](50/RESEARCH.md). Enviado como parcial con referencia F9EEZQ sobre los puntos de tangencia y la masa de intervalos. Queda abierta la existencia de una derivada positiva finita.
