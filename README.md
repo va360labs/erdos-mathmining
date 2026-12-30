@@ -7,6 +7,7 @@
 | [552(i)](552/PRUEBA.md) | Números de Ramsey para un ciclo de longitud cuatro frente a una estrella | Familia infinita de valores exactos |
 | [614](614/PRUEBA.md) | Clasificación y recuento de grafos que alcanzan o rozan el mínimo de aristas | Hasta la tercera banda de tamaños |
 | [982](982/PRUEBA.md) | Distancias distintas desde un vértice | Restricciones de rigidez y generación del cuerpo de coordenadas |
+| [1183(i)](1183/PRUEBA.md) | Familias de conjuntos de un color cerradas por unión e intersección | Cota inferior de $13n/20-O(1)$ |
 
 Cada carpeta contiene la demostración, el código de comprobación y un registro de investigación con antecedentes, límites y pasos pendientes. El [registro general](RESEARCH.md) enlaza los detalles. La publicación de estas notas no acredita una evaluación favorable.
 
