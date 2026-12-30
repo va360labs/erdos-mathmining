@@ -21,6 +21,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 - [711(i) · Múltiplos distintos](711/RESEARCH.md). Enviado como parcial con referencia 5M76SM. Estudia la frecuencia de inicios excepcionales. El peor inicio sigue abierto.
 - [712 · Densidades de Turán](712/RESEARCH.md). Enviado como parcial con referencia JQUKEM sobre el segundo término para uniformidades pares. La determinación de los límites generales sigue abierta.
 - [982 · Distancias desde un vértice](982/RESEARCH.md). Enviado como parcial con referencia BFPQYE. Quedan por tratar los patrones de empates rígidos.
+- [1029 · Ramsey diagonal](1029/RESEARCH.md). Resultado parcial sobre la barrera óptima de multiplicidad para dos criterios en el modelo cuadrático. La divergencia general sigue abierta.
 - [1052 · Números perfectos unitarios](1052/RESEARCH.md). Enviado como parcial con referencia S9BDTQ para $\Omega(K)\le5$ y dos cubos. Queda abierta la finitud sin restricciones.
 - [1088 · Distancias distintas en dimensión alta](1088/RESEARCH.md). Enviado como parcial con referencia BYFC2R para cinco y seis puntos con certificados algebraicos. La pregunta sobre el orden óptimo sigue abierta.
 - [1183(i) · Subretículos monocromáticos](1183/RESEARCH.md). Enviado como parcial con referencia 48TBHC. Sigue sin determinarse el orden de crecimiento.
