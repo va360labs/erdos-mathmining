@@ -4,6 +4,7 @@
 
 | Problema | Aportación propuesta | Alcance |
 |---|---|---|
+| [32](32/RESEARCH.md) | Complementos aditivos de los primos | [Número de huecos](32/HUECOS.md), [construcción con constante 36/35 y barrera probabilística](32/construccion.md) |
 | [41](41/VENTANAS.md) | Concentración simultánea en intervalos arbitrariamente alejados | Órdenes impares, cubierta global y condición de convergencia para el orden tres |
 | [50](50/RESEARCH.md) | Derivadas de la distribución de los cocientes de Euler | [Calibre de exponente 8/5](50/SALIDAS.md), [ley de prefijos](50/COCIENTES.md) y [cota inferior con exponente 11/3](50/construccion.md) |
 | [86](86/PRUEBA.md) | Hipercubos sin cuadrados y reglas polinómicas sobre dos elementos | Densidad límite de 1/2 para grado hasta cuatro, con [apéndice](86/APENDICE.md) |
