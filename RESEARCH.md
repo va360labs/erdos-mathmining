@@ -6,7 +6,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 
 - [552(i) · Dos rectas polares](552/RESEARCH.md). Enviado como parcial con referencia VFKQEK. La siguiente cuestión es ampliar las características admisibles.
 - [614 · Grafos próximos al mínimo](614/RESEARCH.md). Enviado como parcial con referencia JXGUPK. El paso siguiente es estudiar las contracciones de rango tres.
-- [661 · Distancias a una cuadrícula densa](661/RESEARCH.md). Resultado parcial sobre la pregunta de Le para densidad fija. Queda abierta la extensión a conjuntos arbitrarios en este enfoque.
+- [661 · Distancias a una cuadrícula densa](661/RESEARCH.md). Enviado como parcial con referencia 37XVQM. Se aborda la pregunta de Le para densidad fija. Queda abierta la extensión a conjuntos arbitrarios en este enfoque.
 - [982 · Distancias desde un vértice](982/RESEARCH.md). Enviado como parcial con referencia BFPQYE. Quedan por tratar los patrones de empates rígidos.
 - [1183(i) · Subretículos monocromáticos](1183/RESEARCH.md). Enviado como parcial con referencia 48TBHC. Sigue sin determinarse el orden de crecimiento.
 
