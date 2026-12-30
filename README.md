@@ -5,6 +5,7 @@
 | Problema | Aportación propuesta | Alcance |
 |---|---|---|
 | [86](86/PRUEBA.md) | Hipercubos sin cuadrados y reglas polinómicas sobre dos elementos | Densidad límite de 1/2 para grado hasta cuatro, con [apéndice](86/APENDICE.md) |
+| [161](161/PRUEBA.md) | Equilibrio simultáneo en todos los tamaños de subconjuntos | Fórmula exacta para $1\le n-t\le\sqrt{\log n}/10$ si $n$ es suficientemente grande, con [apéndice](161/ALTERNATIVA.md) |
 | [552(i)](552/PRUEBA.md) | Números de Ramsey para un ciclo de longitud cuatro frente a una estrella | Familia infinita de valores exactos |
 | [614](614/PRUEBA.md) | Clasificación y recuento de grafos que alcanzan o rozan el mínimo de aristas | Hasta la tercera banda de tamaños |
 | [661](661/PRUEBA.md) | Distancias desde centros arbitrarios a una cuadrícula densa | Orden óptimo de la pérdida por centros excepcionales para densidad fija |
