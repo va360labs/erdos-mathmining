@@ -4,9 +4,11 @@
 
 Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base de problemas de Tao](https://github.com/teorth/erdosproblems/blob/b3337ebac10945fd38acbd00db8a40ec67a26244/data/problems.yaml) con las referencias y entregas recientes de cada problema. Las notas recogen el alcance exacto de cada propuesta, los antecedentes que encontramos y las cuestiones que continúan abiertas.
 
+- [86 · Hipercubos sin cuadrados](86/RESEARCH.md). Resultado parcial para indicadores de grado hasta cuatro. Queda abierta la cuestión de los grados mayores.
 - [552(i) · Dos rectas polares](552/RESEARCH.md). Enviado como parcial con referencia VFKQEK. La siguiente cuestión es ampliar las características admisibles.
 - [614 · Grafos próximos al mínimo](614/RESEARCH.md). Enviado como parcial con referencia JXGUPK. El paso siguiente es estudiar las contracciones de rango tres.
 - [661 · Distancias a una cuadrícula densa](661/RESEARCH.md). Enviado como parcial con referencia 37XVQM. Se aborda la pregunta de Le para densidad fija. Queda abierta la extensión a conjuntos arbitrarios en este enfoque.
+- [711(i) · Múltiplos distintos](711/RESEARCH.md). Resultado parcial sobre la frecuencia de inicios excepcionales. El peor inicio sigue abierto.
 - [982 · Distancias desde un vértice](982/RESEARCH.md). Enviado como parcial con referencia BFPQYE. Quedan por tratar los patrones de empates rígidos.
 - [1183(i) · Subretículos monocromáticos](1183/RESEARCH.md). Enviado como parcial con referencia 48TBHC. Sigue sin determinarse el orden de crecimiento.
 

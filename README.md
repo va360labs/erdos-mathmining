@@ -4,9 +4,11 @@
 
 | Problema | Aportación propuesta | Alcance |
 |---|---|---|
+| [86](86/PRUEBA.md) | Hipercubos sin cuadrados y reglas polinómicas sobre dos elementos | Densidad límite de 1/2 para grado hasta cuatro, con [apéndice](86/APENDICE.md) |
 | [552(i)](552/PRUEBA.md) | Números de Ramsey para un ciclo de longitud cuatro frente a una estrella | Familia infinita de valores exactos |
 | [614](614/PRUEBA.md) | Clasificación y recuento de grafos que alcanzan o rozan el mínimo de aristas | Hasta la tercera banda de tamaños |
 | [661](661/PRUEBA.md) | Distancias desde centros arbitrarios a una cuadrícula densa | Orden óptimo de la pérdida por centros excepcionales para densidad fija |
+| [711(i)](711/PRUEBA.md) | Frecuencia de los fallos al buscar múltiplos distintos | Cotas para bloques trasladados y relación con el soporte de una obstrucción |
 | [982](982/PRUEBA.md) | Distancias distintas desde un vértice | Restricciones de rigidez y generación del cuerpo de coordenadas |
 | [1183(i)](1183/PRUEBA.md) | Familias de conjuntos de un color cerradas por unión e intersección | Cota inferior de $13n/20-O(1)$ |
 
