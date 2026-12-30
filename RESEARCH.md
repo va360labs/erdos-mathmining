@@ -7,6 +7,8 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 - [552(i) · Dos rectas polares](552/RESEARCH.md). Enviado como parcial con referencia VFKQEK. La siguiente cuestión es ampliar las características admisibles.
 - [614 · Grafos próximos al mínimo](614/RESEARCH.md). Enviado como parcial con referencia JXGUPK. El paso siguiente es estudiar las contracciones de rango tres.
 - [982 · Distancias desde un vértice](982/RESEARCH.md). Enviado como parcial con referencia BFPQYE. Quedan por tratar los patrones de empates rígidos.
-- [1183(i) · Subretículos monocromáticos](1183/RESEARCH.md). Cota inferior mediante prefijos. Sigue sin determinarse el orden de crecimiento.
+- [1183(i) · Subretículos monocromáticos](1183/RESEARCH.md). Enviado como parcial con referencia 48TBHC. Sigue sin determinarse el orden de crecimiento.
+
+El formulario confirmó que las cuatro entregas están en cola. Los acuses acreditan la recepción. La prioridad y la validez matemática quedan sujetas a revisión.
 
 El trabajo previo sobre el [problema 1082(i)](https://github.com/va360labs/erdos-1082) se mantiene en su propio repositorio.
