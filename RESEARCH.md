@@ -6,6 +6,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 
 - [41 · Ventanas móviles](41/RESEARCH.md). Enviado como parcial con referencia DN6K48. La cobertura cuantitativa no descarta la concentración dentro de sus componentes.
 - [86 · Hipercubos sin cuadrados](86/RESEARCH.md). Enviado como parcial con referencia TT4KJK. Cubre indicadores de grado hasta cuatro. Queda abierta la cuestión de los grados mayores.
+- [120 · Dilataciones y cifras factoriales](120/RESEARCH.md). Resultado parcial listo para revisión externa. La medida nula de las dilataciones excepcionales no garantiza que el conjunto sea vacío.
 - [161 · Equilibrio simultáneo](161/RESEARCH.md). Enviado como parcial con referencia SXY7ZF para uniformidades próximas a $n$. El salto en cero para ternas sigue abierto.
 - [552(i) · Dos rectas polares](552/RESEARCH.md). Enviado como parcial con referencia VFKQEK. La siguiente cuestión es ampliar las características admisibles.
 - [614 · Grafos próximos al mínimo](614/RESEARCH.md). Enviado como parcial con referencia JXGUPK. El paso siguiente es estudiar las contracciones de rango tres.
