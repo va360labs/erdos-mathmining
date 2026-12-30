@@ -18,6 +18,7 @@
 | [1052](1052/GRADO5.md) | Números perfectos unitarios | Clasificación para $\Omega(K)\le5$ y exclusión de dos cubos en la parte impar repetida |
 | [1088](1088/PRUEBA.md) | Subconjuntos con todas las distancias distintas en dimensión alta | Grado superior 27 para cinco puntos y [58 para seis](1088/SEIS.md), con [lema general](1088/GENERAL.md) |
 | [1183(i)](1183/PRUEBA.md) | Familias de conjuntos de un color cerradas por unión e intersección | Cota inferior de $13n/20-O(1)$ |
+| [1191](1191/RESEARCH.md) | Crecimiento de las sucesiones de Sidon | [Transferencia a primos](1191/TRANSFERENCIA.md), [ventanas cribadas](1191/VENTANAS.md) e [intersecciones](1191/INTERSECCIONES.md) |
 
 Cada carpeta contiene la demostración, el código de comprobación y un registro de investigación con antecedentes, límites y pasos pendientes. El [registro general](RESEARCH.md) enlaza los detalles. La publicación de estas notas no acredita una evaluación favorable.
 

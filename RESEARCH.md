@@ -18,6 +18,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 - [1052 · Números perfectos unitarios](1052/RESEARCH.md). Enviado como parcial con referencia S9BDTQ para $\Omega(K)\le5$ y dos cubos. Queda abierta la finitud sin restricciones.
 - [1088 · Distancias distintas en dimensión alta](1088/RESEARCH.md). Enviado como parcial con referencia BYFC2R para cinco y seis puntos con certificados algebraicos. La pregunta sobre el orden óptimo sigue abierta.
 - [1183(i) · Subretículos monocromáticos](1183/RESEARCH.md). Enviado como parcial con referencia 48TBHC. Sigue sin determinarse el orden de crecimiento.
+- [1191 · Sucesiones de Sidon](1191/RESEARCH.md). Resultado parcial sobre transferencia a primos, ventanas e intersecciones. Siguen abiertas ambas cuestiones generales.
 
 Los acuses acreditan la recepción de las entregas. La prioridad y la validez matemática quedan sujetas a revisión.
 
