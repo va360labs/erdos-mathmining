@@ -11,7 +11,7 @@ Se compararon [Erdős Problem a Day](https://erdosproblemaday.com/) y la [base d
 - [661 · Distancias a una cuadrícula densa](661/RESEARCH.md). Enviado como parcial con referencia 37XVQM. Se aborda la pregunta de Le para densidad fija. Queda abierta la extensión a conjuntos arbitrarios en este enfoque.
 - [711(i) · Múltiplos distintos](711/RESEARCH.md). Enviado como parcial con referencia 5M76SM. Estudia la frecuencia de inicios excepcionales. El peor inicio sigue abierto.
 - [982 · Distancias desde un vértice](982/RESEARCH.md). Enviado como parcial con referencia BFPQYE. Quedan por tratar los patrones de empates rígidos.
-- [1088 · Distancias distintas en dimensión alta](1088/RESEARCH.md). Resultado parcial para cinco y seis puntos con certificados algebraicos. La pregunta sobre el orden óptimo sigue abierta.
+- [1088 · Distancias distintas en dimensión alta](1088/RESEARCH.md). Enviado como parcial con referencia BYFC2R para cinco y seis puntos con certificados algebraicos. La pregunta sobre el orden óptimo sigue abierta.
 - [1183(i) · Subretículos monocromáticos](1183/RESEARCH.md). Enviado como parcial con referencia 48TBHC. Sigue sin determinarse el orden de crecimiento.
 
 Los acuses acreditan la recepción de las entregas. La prioridad y la validez matemática quedan sujetas a revisión.
