@@ -9,6 +9,7 @@
 | [50](50/RESEARCH.md) | Derivadas de la distribución de los cocientes de Euler | [Calibre de exponente 8/5](50/SALIDAS.md), [ley de prefijos](50/COCIENTES.md) y [cota inferior con exponente 11/3](50/construccion.md) |
 | [86](86/PRUEBA.md) | Hipercubos sin cuadrados y reglas polinómicas sobre dos elementos | Densidad límite de 1/2 para grado hasta cuatro, con [apéndice](86/APENDICE.md) |
 | [120](120/ESCALAS.md) | Dilataciones excepcionales para sucesiones que tienden a cero | Calibres de Hausdorff para el factorial y [obstrucción con cifras](120/PREFIJOS.md) |
+| [159](159/RESEARCH.md) | Ramsey de un cuadrilátero frente a un clique | [Pentágonos por arista](159/pentagonos.md), [árboles inducidos](159/arboles.md), [recubrimientos](159/independencia.md) y [cota para la construcción de Mubayi y Verstraëte](159/polaridad.md) |
 | [161](161/PRUEBA.md) | Equilibrio simultáneo en todos los tamaños de subconjuntos | Fórmula exacta para $1\le n-t\le\sqrt{\log n}/10$ si $n$ es suficientemente grande, con [apéndice](161/ALTERNATIVA.md) |
 | [241](241/RESEARCH.md) | Conjuntos con sumas triples únicas | [Máximo continuo](241/continuo.md), [estabilidad](241/estabilidad.md), [momentos](241/momentos.md), [rigidez de Bose y Chowla](241/construccion.md) y [diferencias](241/diferencias.md) |
 | [470(i)](470/PRUEBA.md) | Exceso relativo de los números extraños para menor primo grande | Coeficiente general $2^{1736/3375}$, [prefijo](470/PREFIJO.md) y [factor común](470/intervalos.md) |
