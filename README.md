@@ -10,6 +10,7 @@
 | [86](86/PRUEBA.md) | Hipercubos sin cuadrados y reglas polinómicas sobre dos elementos | Densidad límite de 1/2 para grado hasta cuatro, con [apéndice](86/APENDICE.md) |
 | [120](120/ESCALAS.md) | Dilataciones excepcionales para sucesiones que tienden a cero | Calibres de Hausdorff para el factorial y [obstrucción con cifras](120/PREFIJOS.md) |
 | [161](161/PRUEBA.md) | Equilibrio simultáneo en todos los tamaños de subconjuntos | Fórmula exacta para $1\le n-t\le\sqrt{\log n}/10$ si $n$ es suficientemente grande, con [apéndice](161/ALTERNATIVA.md) |
+| [241](241/RESEARCH.md) | Conjuntos con sumas triples únicas | [Máximo continuo](241/continuo.md), [estabilidad](241/estabilidad.md), [momentos](241/momentos.md), [rigidez de Bose y Chowla](241/construccion.md) y [diferencias](241/diferencias.md) |
 | [470(i)](470/PRUEBA.md) | Exceso relativo de los números extraños para menor primo grande | Coeficiente general $2^{1736/3375}$, [prefijo](470/PREFIJO.md) y [factor común](470/intervalos.md) |
 | [552(i)](552/PRUEBA.md) | Números de Ramsey para un ciclo de longitud cuatro frente a una estrella | Familia infinita de valores exactos |
 | [614](614/PRUEBA.md) | Clasificación y recuento de grafos que alcanzan o rozan el mínimo de aristas | Hasta la tercera banda de tamaños |
